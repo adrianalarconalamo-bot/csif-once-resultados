@@ -1,18 +1,18 @@
-02/12/2026
+03/12/2026
 
 *Demora el reintegro de las primeras cifras del cupón*
 Sorteo  Lunes a Viernes
 
-0 30/11/2026 02 días
-1 03/11/2026 21 días
-2 26/11/2026 04 días
-3 13/11/2026 13 días
-4 16/11/2026 12 días
-5 02/12/2026 00 días
-6 27/11/2026 03 días
-7 18/11/2026 10 días
-8 25/11/2026 05 días
-9 01/12/2026 01 día
+0 30/11/2026 03 días
+1 03/11/2026 22 días
+2 26/11/2026 05 días
+3 13/11/2026 14 días
+4 16/11/2026 13 días
+5 02/12/2026 01 día
+6 27/11/2026 04 días
+7 18/11/2026 11 días
+8 25/11/2026 06 días
+9 01/12/2026 02 días
 
 Hola la primera cifra solo se cuenta de lunes a viernes,
 (_*el sábado y domingo no hay reintegro y esos días no se cuentan. )*_
@@ -20,16 +20,16 @@ Hola la primera cifra solo se cuenta de lunes a viernes,
 *Demora las terminaciones*
 *del cupón*
 
-0 08/10/2026 55 días
-1 28/11/2026 04 días
-2 18/11/2026 14 días
-3 29/11/2026 03 días
-4 08/11/2026 24 días
-5 02/12/2026 00 días
-6 01/12/2026 01 día
-7 29/10/2026 34 días
-8 24/11/2026 08 días
-9 30/11/2026 02 días
+0 08/10/2026 56 días
+1 28/11/2026 05 días
+2 18/11/2026 15 días
+3 29/11/2026 04 días
+4 08/11/2026 25 días
+5 02/12/2026 01 día
+6 01/12/2026 02 días
+7 29/10/2026 35 días
+8 24/11/2026 09 días
+9 30/11/2026 03 días
 
 CSIF ONCE
 ESTAMOS POR TI
