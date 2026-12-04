@@ -1,10 +1,17 @@
 {
-  "actualizado": "04/12/2026 11:15",
+  "actualizado": "04/12/2026 13:59",
   "resultados": [
     {
       "tipo": "Triplex de la ONCE",
       "fecha": "Viernes, 04/12/2026, Sorteo 1",
       "numero": "299",
+      "serie": "",
+      "importebote": "0"
+    },
+    {
+      "tipo": "Triplex de la ONCE",
+      "fecha": "Viernes, 04/12/2026, Sorteo 2",
+      "numero": "855",
       "serie": "",
       "importebote": "0"
     },
@@ -16,9 +23,23 @@
       "importebote": "0"
     },
     {
+      "tipo": "Dupla de la ONCE",
+      "fecha": "Viernes, 04/12/2026, Sorteo 2",
+      "numero": "14",
+      "serie": "",
+      "importebote": "0"
+    },
+    {
       "tipo": "Super 11",
       "fecha": "Viernes, 04/12/2026, Sorteo 1",
       "numero": "01,02,05,06,12,15,18,19,23,31,32,33,38,40,44,51,57,58,68,80",
+      "serie": "",
+      "importebote": "1000000"
+    },
+    {
+      "tipo": "Super 11",
+      "fecha": "Viernes, 04/12/2026, Sorteo 2",
+      "numero": "07,09,10,14,19,21,22,23,25,27,30,39,45,47,49,54,57,74,75,80",
       "serie": "",
       "importebote": "1000000"
     }
