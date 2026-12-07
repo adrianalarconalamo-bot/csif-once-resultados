@@ -1,152 +1,124 @@
 {
-  "actualizado": "07/12/2026 02:01",
+  "actualizado": "07/12/2026 21:45",
   "resultados": [
     {
+      "tipo": "Cupón Diario",
+      "fecha": "Lunes, 07/12/2026",
+      "numero": "31373",
+      "serie": "010",
+      "importebote": "0"
+    },
+    {
       "tipo": "Triplex de la ONCE",
-      "fecha": "Domingo, 06/12/2026, Sorteo 1",
-      "numero": "522",
+      "fecha": "Lunes, 07/12/2026, Sorteo 1",
+      "numero": "897",
       "serie": "",
       "importebote": "0"
     },
     {
       "tipo": "Triplex de la ONCE",
-      "fecha": "Domingo, 06/12/2026, Sorteo 2",
-      "numero": "068",
+      "fecha": "Lunes, 07/12/2026, Sorteo 2",
+      "numero": "339",
       "serie": "",
       "importebote": "0"
     },
     {
       "tipo": "Triplex de la ONCE",
-      "fecha": "Domingo, 06/12/2026, Sorteo 3",
-      "numero": "098",
+      "fecha": "Lunes, 07/12/2026, Sorteo 3",
+      "numero": "886",
       "serie": "",
       "importebote": "0"
     },
     {
       "tipo": "Triplex de la ONCE",
-      "fecha": "Domingo, 06/12/2026, Sorteo 4",
-      "numero": "160",
+      "fecha": "Lunes, 07/12/2026, Sorteo 4",
+      "numero": "814",
       "serie": "",
       "importebote": "0"
     },
     {
       "tipo": "Triplex de la ONCE",
-      "fecha": "Domingo, 06/12/2026, Sorteo 5",
-      "numero": "395",
+      "fecha": "Lunes, 07/12/2026, Sorteo 5",
+      "numero": "596",
       "serie": "",
       "importebote": "0"
     },
     {
       "tipo": "Mi Día",
-      "fecha": "Domingo, 06/12/2026",
-      "numero": "16 FEB 1930 08",
+      "fecha": "Lunes, 07/12/2026",
+      "numero": "20 AGO 1956 10",
       "serie": "",
       "importebote": "0"
     },
     {
       "tipo": "Dupla de la ONCE",
-      "fecha": "Domingo, 06/12/2026, Sorteo 1",
-      "numero": "09",
+      "fecha": "Lunes, 07/12/2026, Sorteo 1",
+      "numero": "14",
       "serie": "",
       "importebote": "0"
     },
     {
       "tipo": "Dupla de la ONCE",
-      "fecha": "Domingo, 06/12/2026, Sorteo 2",
+      "fecha": "Lunes, 07/12/2026, Sorteo 2",
+      "numero": "05",
+      "serie": "",
+      "importebote": "0"
+    },
+    {
+      "tipo": "Dupla de la ONCE",
+      "fecha": "Lunes, 07/12/2026, Sorteo 3",
       "numero": "08",
       "serie": "",
       "importebote": "0"
     },
     {
       "tipo": "Dupla de la ONCE",
-      "fecha": "Domingo, 06/12/2026, Sorteo 3",
-      "numero": "14",
+      "fecha": "Lunes, 07/12/2026, Sorteo 4",
+      "numero": "08",
       "serie": "",
       "importebote": "0"
     },
     {
       "tipo": "Dupla de la ONCE",
-      "fecha": "Domingo, 06/12/2026, Sorteo 4",
-      "numero": "10",
-      "serie": "",
-      "importebote": "0"
-    },
-    {
-      "tipo": "Dupla de la ONCE",
-      "fecha": "Domingo, 06/12/2026, Sorteo 5",
-      "numero": "14",
+      "fecha": "Lunes, 07/12/2026, Sorteo 5",
+      "numero": "05",
       "serie": "",
       "importebote": "0"
     },
     {
       "tipo": "Super 11",
-      "fecha": "Domingo, 06/12/2026, Sorteo 1",
-      "numero": "06,08,14,19,21,25,27,28,35,42,43,46,48,52,61,62,71,72,74,79",
+      "fecha": "Lunes, 07/12/2026, Sorteo 1",
+      "numero": "01,06,09,10,11,15,18,20,21,24,25,36,41,54,66,68,72,77,79,83",
       "serie": "",
       "importebote": "1000000"
     },
     {
       "tipo": "Super 11",
-      "fecha": "Domingo, 06/12/2026, Sorteo 2",
-      "numero": "01,02,03,04,06,13,15,19,34,36,43,44,46,50,51,59,61,66,67,77",
+      "fecha": "Lunes, 07/12/2026, Sorteo 2",
+      "numero": "03,05,08,13,21,23,31,41,43,44,49,53,56,59,64,68,70,79,81,83",
       "serie": "",
       "importebote": "1000000"
     },
     {
       "tipo": "Super 11",
-      "fecha": "Domingo, 06/12/2026, Sorteo 3",
-      "numero": "06,08,26,33,34,37,40,43,44,49,51,52,57,60,64,69,72,79,81,83",
+      "fecha": "Lunes, 07/12/2026, Sorteo 3",
+      "numero": "05,06,07,08,18,23,25,30,34,35,53,56,59,70,71,74,76,77,84,85",
       "serie": "",
       "importebote": "1000000"
     },
     {
       "tipo": "Super 11",
-      "fecha": "Domingo, 06/12/2026, Sorteo 4",
-      "numero": "06,10,12,23,26,29,33,38,47,53,54,55,59,65,72,76,77,83,84,85",
+      "fecha": "Lunes, 07/12/2026, Sorteo 4",
+      "numero": "08,09,10,16,21,22,25,28,29,31,36,41,45,66,68,69,71,75,80,82",
       "serie": "",
       "importebote": "1000000"
     },
     {
       "tipo": "Super 11",
-      "fecha": "Domingo, 06/12/2026, Sorteo 5",
-      "numero": "01,03,04,10,20,21,26,27,32,36,39,40,46,50,56,72,74,82,83,84",
+      "fecha": "Lunes, 07/12/2026, Sorteo 5",
+      "numero": "05,06,07,10,11,12,14,20,24,40,41,44,55,58,68,70,75,76,82,85",
       "serie": "",
       "importebote": "1000000"
-    },
-    {
-      "tipo": "Sueldazo",
-      "fecha": "Domingo, 06/12/2026",
-      "numero": "16659",
-      "serie": "020",
-      "importebote": "0"
-    },
-    {
-      "tipo": "Sueldazo adicional",
-      "fecha": "Domingo, 06/12/2026",
-      "numero": "10183",
-      "serie": "049",
-      "importebote": "0"
-    },
-    {
-      "tipo": "Sueldazo adicional",
-      "fecha": "Domingo, 06/12/2026",
-      "numero": "41316",
-      "serie": "024",
-      "importebote": "0"
-    },
-    {
-      "tipo": "Sueldazo adicional",
-      "fecha": "Domingo, 06/12/2026",
-      "numero": "44657",
-      "serie": "025",
-      "importebote": "0"
-    },
-    {
-      "tipo": "Sueldazo adicional",
-      "fecha": "Domingo, 06/12/2026",
-      "numero": "91444",
-      "serie": "019",
-      "importebote": "0"
     }
   ]
 }
