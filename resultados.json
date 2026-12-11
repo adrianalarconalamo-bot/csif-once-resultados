@@ -1,5 +1,5 @@
 {
-  "actualizado": "11/12/2026 14:45",
+  "actualizado": "11/12/2026 21:45",
   "resultados": [
     {
       "tipo": "Triplex de la ONCE",
@@ -23,6 +23,34 @@
       "importebote": "0"
     },
     {
+      "tipo": "Triplex de la ONCE",
+      "fecha": "Viernes, 11/12/2026, Sorteo 4",
+      "numero": "403",
+      "serie": "",
+      "importebote": "0"
+    },
+    {
+      "tipo": "Triplex de la ONCE",
+      "fecha": "Viernes, 11/12/2026, Sorteo 5",
+      "numero": "788",
+      "serie": "",
+      "importebote": "0"
+    },
+    {
+      "tipo": "Mi Día",
+      "fecha": "Viernes, 11/12/2026",
+      "numero": "06 JUN 1967 01",
+      "serie": "",
+      "importebote": "0"
+    },
+    {
+      "tipo": "Eurojackpot",
+      "fecha": "Viernes, 11/12/2026",
+      "numero": "01,21,22,27,43",
+      "serie": "01,02",
+      "importebote": "37000000"
+    },
+    {
       "tipo": "Dupla de la ONCE",
       "fecha": "Viernes, 11/12/2026, Sorteo 1",
       "numero": "09",
@@ -44,6 +72,27 @@
       "importebote": "0"
     },
     {
+      "tipo": "Dupla de la ONCE",
+      "fecha": "Viernes, 11/12/2026, Sorteo 4",
+      "numero": "09",
+      "serie": "",
+      "importebote": "0"
+    },
+    {
+      "tipo": "Dupla de la ONCE",
+      "fecha": "Viernes, 11/12/2026, Sorteo 5",
+      "numero": "01",
+      "serie": "",
+      "importebote": "0"
+    },
+    {
+      "tipo": "Cuponazo",
+      "fecha": "Viernes, 11/12/2026",
+      "numero": "25496",
+      "serie": "116",
+      "importebote": "0"
+    },
+    {
       "tipo": "Super 11",
       "fecha": "Viernes, 11/12/2026, Sorteo 1",
       "numero": "01,03,05,11,12,14,15,18,24,37,38,43,53,55,67,68,70,73,75,76",
@@ -61,6 +110,20 @@
       "tipo": "Super 11",
       "fecha": "Viernes, 11/12/2026, Sorteo 3",
       "numero": "02,04,08,14,24,28,30,36,39,40,42,53,54,60,61,67,78,80,83,85",
+      "serie": "",
+      "importebote": "1000000"
+    },
+    {
+      "tipo": "Super 11",
+      "fecha": "Viernes, 11/12/2026, Sorteo 4",
+      "numero": "01,04,05,11,12,19,20,25,27,29,32,46,50,56,58,60,61,75,78,84",
+      "serie": "",
+      "importebote": "1000000"
+    },
+    {
+      "tipo": "Super 11",
+      "fecha": "Viernes, 11/12/2026, Sorteo 5",
+      "numero": "07,11,15,16,17,20,26,34,38,44,49,50,52,53,55,67,69,76,80,83",
       "serie": "",
       "importebote": "1000000"
     }

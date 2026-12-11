@@ -5,7 +5,7 @@ Sorteo  Lunes a Viernes
 
 0 30/11/2026 09 días
 1 03/11/2026 28 días
-2 09/12/2026 02 días
+2 11/12/2026 00 días
 3 07/12/2026 04 días
 4 04/12/2026 05 días
 5 02/12/2026 07 días
@@ -26,7 +26,7 @@ Hola la primera cifra solo se cuenta de lunes a viernes,
 3 07/12/2026 04 días
 4 08/11/2026 33 días
 5 02/12/2026 09 días
-6 01/12/2026 10 días
+6 11/12/2026 00 días
 7 10/12/2026 01 día
 8 24/11/2026 17 días
 9 06/12/2026 05 días
