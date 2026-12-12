@@ -1,10 +1,24 @@
 {
-  "actualizado": "12/12/2026 11:01",
+  "actualizado": "12/12/2026 14:43",
   "resultados": [
     {
       "tipo": "Triplex de la ONCE",
       "fecha": "Sábado, 12/12/2026, Sorteo 1",
       "numero": "171",
+      "serie": "",
+      "importebote": "0"
+    },
+    {
+      "tipo": "Triplex de la ONCE",
+      "fecha": "Sábado, 12/12/2026, Sorteo 2",
+      "numero": "580",
+      "serie": "",
+      "importebote": "0"
+    },
+    {
+      "tipo": "Triplex de la ONCE",
+      "fecha": "Sábado, 12/12/2026, Sorteo 3",
+      "numero": "076",
       "serie": "",
       "importebote": "0"
     },
@@ -16,9 +30,37 @@
       "importebote": "0"
     },
     {
+      "tipo": "Dupla de la ONCE",
+      "fecha": "Sábado, 12/12/2026, Sorteo 2",
+      "numero": "11",
+      "serie": "",
+      "importebote": "0"
+    },
+    {
+      "tipo": "Dupla de la ONCE",
+      "fecha": "Sábado, 12/12/2026, Sorteo 3",
+      "numero": "03",
+      "serie": "",
+      "importebote": "0"
+    },
+    {
       "tipo": "Super 11",
       "fecha": "Sábado, 12/12/2026, Sorteo 1",
       "numero": "07,12,18,19,21,34,35,36,42,43,49,57,61,62,71,72,76,80,83,84",
+      "serie": "",
+      "importebote": "1000000"
+    },
+    {
+      "tipo": "Super 11",
+      "fecha": "Sábado, 12/12/2026, Sorteo 2",
+      "numero": "02,04,14,21,25,26,32,35,42,43,44,55,62,69,72,73,76,77,82,83",
+      "serie": "",
+      "importebote": "1000000"
+    },
+    {
+      "tipo": "Super 11",
+      "fecha": "Sábado, 12/12/2026, Sorteo 3",
+      "numero": "03,05,17,25,27,30,36,43,49,53,54,56,60,61,68,71,74,75,76,80",
       "serie": "",
       "importebote": "1000000"
     }
