@@ -1,6 +1,13 @@
 {
-  "actualizado": "15/12/2026 19:24",
+  "actualizado": "15/12/2026 21:45",
   "resultados": [
+    {
+      "tipo": "Cupón Diario",
+      "fecha": "Martes, 15/12/2026",
+      "numero": "44618",
+      "serie": "049",
+      "importebote": "0"
+    },
     {
       "tipo": "Triplex de la ONCE",
       "fecha": "Martes, 15/12/2026, Sorteo 1",
@@ -28,6 +35,27 @@
       "numero": "903",
       "serie": "",
       "importebote": "0"
+    },
+    {
+      "tipo": "Triplex de la ONCE",
+      "fecha": "Martes, 15/12/2026, Sorteo 5",
+      "numero": "993",
+      "serie": "",
+      "importebote": "0"
+    },
+    {
+      "tipo": "Mi Día",
+      "fecha": "Martes, 15/12/2026",
+      "numero": "13 OCT 2005 07",
+      "serie": "",
+      "importebote": "0"
+    },
+    {
+      "tipo": "Eurojackpot",
+      "fecha": "Martes, 15/12/2026",
+      "numero": "02,15,17,27,33",
+      "serie": "02,09",
+      "importebote": "46000000"
     },
     {
       "tipo": "Dupla de la ONCE",
@@ -58,6 +86,13 @@
       "importebote": "0"
     },
     {
+      "tipo": "Dupla de la ONCE",
+      "fecha": "Martes, 15/12/2026, Sorteo 5",
+      "numero": "05",
+      "serie": "",
+      "importebote": "0"
+    },
+    {
       "tipo": "Super 11",
       "fecha": "Martes, 15/12/2026, Sorteo 1",
       "numero": "05,06,07,13,16,24,26,38,41,50,52,55,63,65,67,69,70,71,73,85",
@@ -82,6 +117,13 @@
       "tipo": "Super 11",
       "fecha": "Martes, 15/12/2026, Sorteo 4",
       "numero": "02,06,09,10,11,14,21,22,28,40,41,44,46,47,50,57,59,60,71,77",
+      "serie": "",
+      "importebote": "1000000"
+    },
+    {
+      "tipo": "Super 11",
+      "fecha": "Martes, 15/12/2026, Sorteo 5",
+      "numero": "04,07,09,19,23,33,42,44,46,47,48,50,53,64,69,74,78,80,81,83",
       "serie": "",
       "importebote": "1000000"
     }

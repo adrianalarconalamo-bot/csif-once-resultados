@@ -7,7 +7,7 @@ Sorteo  Lunes a Viernes
 1 03/11/2026 30 días
 2 11/12/2026 02 días
 3 07/12/2026 06 días
-4 04/12/2026 07 días
+4 15/12/2026 00 días
 5 02/12/2026 09 días
 6 14/12/2026 01 día
 7 18/11/2026 19 días
@@ -28,7 +28,7 @@ Hola la primera cifra solo se cuenta de lunes a viernes,
 5 13/12/2026 02 días
 6 14/12/2026 01 día
 7 10/12/2026 05 días
-8 12/12/2026 03 días
+8 15/12/2026 00 días
 9 06/12/2026 09 días
 
 CSIF ONCE
