@@ -1,11 +1,11 @@
 {
-  "fecha": "28/12/2026",
-  "hora": "21:45:39",
+  "fecha": "29/12/2026",
+  "hora": "21:45:35",
   "metodo": "callmebot",
   "partes": 2,
   "caracteres": [
     929,
-    420
+    514
   ],
   "demoras": true,
   "formato": "mismo mensaje original que Telegram (partido si >950 chars)",
